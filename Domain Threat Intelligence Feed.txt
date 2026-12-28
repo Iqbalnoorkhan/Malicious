@@ -1422,3 +1422,10 @@ debate-sides-convergence-pts.trycloudflare.com
 cloudredirect.online
 forest-pet.com
 externalfavicons.online
+oast.fun
+oast.pro
+oast.live
+oast.site
+oast.online
+dnslog.cn
+webhook.site
