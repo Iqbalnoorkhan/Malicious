@@ -1429,3 +1429,17 @@ oast.site
 oast.online
 dnslog.cn
 webhook.site
+arcadehearth.com
+roomsranked.com
+marchslurp.com
+euploading.com
+microsft.help
+nginxmysql.com
+sqlserver-sqlite.com
+ddduuuppp.com
+a9feaa02.rbndr.us
+a9fea9fe.rbndr.us
+fj2.dxwerh.dnslog.cn
+fj3.dxwerh.dnslog.cn
+fj4.dxwerh.dnslog.cn
+fj5.dxwerh.dnslog.cn
