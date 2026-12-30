@@ -1407,11 +1407,11 @@ minningsutu.com
 edgecdn-embza6g8cacagcbn.z01.azurefd.net
 public-usa.mkt.dynamics.com
 rdrect-usa1.mkt.dynamics.com
-cdn.updatedebian.work:443/api/v0/vendor/Settings
-spoo.me/nVDNNq
-x.trustx.cc/iispost.php
-i.jiancai008.com/sys/iis.exe
-i.jiancai008.com/sys/sihosts.exe
+cdn.updatedebian.work
+spoo.me
+x.trustx.cc
+i.jiancai008.com
+i.jiancai008.com
 i.jiancai008.com
 site.jiancai008.com
 i.zhzy999.net
